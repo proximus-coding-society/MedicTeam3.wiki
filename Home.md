@@ -1,1 +1,1 @@
-Welcome to the MedicTeam3 wiki!
+<center><h1>Care for You : Connecting with Doctor</h1></center>
